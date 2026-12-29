@@ -1,0 +1,212 @@
+{
+  "01": {
+    "title": "Field Notes",
+    "folder": "challenges/q01",
+    "module": 1,
+    "level": "Easy"
+  },
+  "02": {
+    "title": "Access Badge",
+    "folder": "challenges/q02",
+    "module": 1,
+    "level": "Easy"
+  },
+  "03": {
+    "title": "Product Window",
+    "folder": "challenges/q03",
+    "module": 1,
+    "level": "Easy"
+  },
+  "04": {
+    "title": "Profile Card",
+    "folder": "challenges/q04",
+    "module": 1,
+    "level": "Medium"
+  },
+  "05": {
+    "title": "Supplier Portal",
+    "folder": "challenges/q05",
+    "module": 1,
+    "level": "Medium"
+  },
+  "06": {
+    "title": "Article Desk",
+    "folder": "challenges/q06",
+    "module": 2,
+    "level": "Easy"
+  },
+  "07": {
+    "title": "Comment Feed",
+    "folder": "challenges/q07",
+    "module": 2,
+    "level": "Easy"
+  },
+  "08": {
+    "title": "Guest List",
+    "folder": "challenges/q08",
+    "module": 2,
+    "level": "Easy"
+  },
+  "09": {
+    "title": "Release Desk",
+    "folder": "challenges/q09",
+    "module": 2,
+    "level": "Easy"
+  },
+  "10": {
+    "title": "Reading Panel",
+    "folder": "challenges/q10",
+    "module": 2,
+    "level": "Medium"
+  },
+  "11": {
+    "title": "Account Desk",
+    "folder": "challenges/q11",
+    "module": 3,
+    "level": "Easy"
+  },
+  "12": {
+    "title": "Member Lookup",
+    "folder": "challenges/q12",
+    "module": 3,
+    "level": "Easy"
+  },
+  "13": {
+    "title": "Receiving Dock",
+    "folder": "challenges/q13",
+    "module": 3,
+    "level": "Easy"
+  },
+  "14": {
+    "title": "Reading Archive",
+    "folder": "challenges/q14",
+    "module": 3,
+    "level": "Easy"
+  },
+  "15": {
+    "title": "Invite Queue",
+    "folder": "challenges/q15",
+    "module": 3,
+    "level": "Hard"
+  },
+  "16": {
+    "title": "Trail Catalog",
+    "folder": "challenges/q16",
+    "module": 4,
+    "level": "Medium"
+  },
+  "17": {
+    "title": "Dispatch Board",
+    "folder": "challenges/q17",
+    "module": 4,
+    "level": "Medium"
+  },
+  "18": {
+    "title": "Ledger Window",
+    "folder": "challenges/q18",
+    "module": 4,
+    "level": "Medium"
+  },
+  "19": {
+    "title": "Staff Directory",
+    "folder": "challenges/q19",
+    "module": 4,
+    "level": "Easy"
+  },
+  "20": {
+    "title": "Order History",
+    "folder": "challenges/q20",
+    "module": 4,
+    "level": "Medium"
+  },
+  "21": {
+    "title": "Discussion Thread",
+    "folder": "challenges/q21",
+    "module": 5,
+    "level": "Medium"
+  },
+  "22": {
+    "title": "Buyer Receipts",
+    "folder": "challenges/q22",
+    "module": 5,
+    "level": "Medium"
+  },
+  "23": {
+    "title": "Purchase Search",
+    "folder": "challenges/q23",
+    "module": 5,
+    "level": "Hard"
+  },
+  "24": {
+    "title": "Daily Sales",
+    "folder": "challenges/q24",
+    "module": 5,
+    "level": "Medium"
+  },
+  "25": {
+    "title": "Warehouse Statement",
+    "folder": "challenges/q25",
+    "module": 5,
+    "level": "Hard"
+  },
+  "26": {
+    "title": "Review Box",
+    "folder": "challenges/q26",
+    "module": 6,
+    "level": "Medium"
+  },
+  "27": {
+    "title": "Member Registration",
+    "folder": "challenges/q27",
+    "module": 6,
+    "level": "Medium"
+  },
+  "28": {
+    "title": "Newsstand",
+    "folder": "challenges/q28",
+    "module": 6,
+    "level": "Medium"
+  },
+  "29": {
+    "title": "Account Settings",
+    "folder": "challenges/q29",
+    "module": 6,
+    "level": "Hard"
+  },
+  "30": {
+    "title": "Credit Transfer",
+    "folder": "challenges/q30",
+    "module": 7,
+    "level": "Hard"
+  },
+  "31": {
+    "title": "Check-in Window",
+    "folder": "challenges/q31",
+    "module": 7,
+    "level": "Hard"
+  },
+  "32": {
+    "title": "Refund Receipt",
+    "folder": "challenges/q32",
+    "module": 7,
+    "level": "Medium"
+  },
+  "A": {
+    "title": "Tidepool Journal",
+    "folder": "mocks/mock_a",
+    "module": 8,
+    "level": "Mock"
+  },
+  "B": {
+    "title": "Trail Shop",
+    "folder": "mocks/mock_b",
+    "module": 8,
+    "level": "Mock"
+  },
+  "C": {
+    "title": "Studio Calendar",
+    "folder": "mocks/mock_c",
+    "module": 8,
+    "level": "Mock"
+  }
+}
